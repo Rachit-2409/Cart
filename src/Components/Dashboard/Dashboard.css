@@ -1,0 +1,14 @@
+form{
+    display: flex;
+    flex-direction: column;
+}
+.input-element{
+    display: flex;
+    margin-bottom: 10px;
+    gap: 10px;
+    align-items: stretch;
+}
+.input-element input{
+    width: 80%;
+    padding: 10px;
+}

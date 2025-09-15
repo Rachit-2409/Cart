@@ -1,0 +1,41 @@
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* makes all children equal in height */
+  flex-wrap: wrap;
+  gap: 20px; /* optional spacing between cards */
+}
+
+.product-block {
+  width: 350px;
+  min-height: 500px;   /* force equal height */
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;  /* stack content vertically */
+  box-shadow: 1px 3px 5px  rgba(128, 128, 128, 0.562);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.image-block {
+  height: 200px;
+  width: 100%;
+  flex-shrink: 0; /* keep image height fixed */
+}
+
+.product-block .image-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.price {
+  margin-top: auto;   /* pushes price to the bottom */
+  padding: 10px;
+  border-radius: 20px;
+  color: #fff;
+  text-align: center;
+  color: #2d2d2d;
+  font-weight: 900;
+}

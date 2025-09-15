@@ -1,0 +1,15 @@
+.product-info{
+    display: flex;
+    padding: 70px 10px;
+}
+.left{
+    width: 50%;
+}
+.right{
+    width: 50%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    text-align: left;
+}
